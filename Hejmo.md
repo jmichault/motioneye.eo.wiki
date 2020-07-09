@@ -32,29 +32,27 @@ noto: Raspbian Buster venas kun motion versio 4.1; estas tamen rekomendinde ke v
 
 **noto:** Se pillow ne instalas, vi povas provi instali ĝin el oficialaj retoj per `sudo apt-get install python-pillow`.
 
-## Preparu la agordan dosierujon:
+## Instalu la servon
 
-    sudo mkdir -p /etc/motioneye
-    sudo cp /usr/local/share/motioneye/extra/motioneye.conf.sample /etc/motioneye/motioneye.conf
+    sudo debian_install
 
-## Preparu la amaskomunikilaron:
+Motioneye nun estas atingebla sur la haveno 8765: http://localhost:8765/ (aŭ http://IP_aŭ_nomo:8765/ de alia stacio en la loka reto). La uzanto defaŭlta estas "admin", sen pasvorto.
 
-    sudo mkdir -p /var/lib/motioneye
 
-## Aldonu init-skripton, agordi ĝin por funkcii ĉe ekfunkciigo kaj komenci la servilon MotionEye:
-
-    sudo cp /usr/local/share/motioneye/extra/motioneye.systemd-unit-local /etc/systemd/system/motioneye.service
-    sudo systemctl daemon-reload
-    sudo systemctl enable motioneye
-    sudo systemctl start motioneye
-
-## Ŝanĝu la komencan skripton al alia lingvo
+# Ŝanĝu la komencan skripton al alia lingvo
 
 Se vi volas, ke motioneye uzu lingvon krom la defaŭlta lingvo: modifu la dosieron "/etc/systemd/system/motioneye.service", malkomentante la linion "#Environment=LANGUAGE=en" (forigu la "#" kaj anstataŭigu "en" laŭ via lingvo)
 
     sudo nano /etc/systemd/system/motioneye.service
     sudo systemctl daemon-reload
     sudo systemctl restart motioneye
+    
+# Ĝisdatigo
+    cd motioneye.eo
+    git pull
+    sudo systemctl stop motioneye
+    sudo pip install .
+    sudo systemctl start motioneye
     
 
 
