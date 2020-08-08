@@ -31,7 +31,7 @@ note: Raspbian Buster est livré avec la version 4.1 de motion ; il est toutefoi
 
 ## Installez le service :
 
-    sudo debian_install
+    sudo ./debian_install
 
 Motioneye est maintenant accessible sur le port 8765 : http://localhost:8765/ (ou http://IP_ou_nom:8765/ depuis un autre poste du réseau local.) L'utilisateur par défaut est «admin», sans mot de passe.
 
