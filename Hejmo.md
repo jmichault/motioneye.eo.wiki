@@ -9,9 +9,9 @@ Pli da informoj (sed en la angla) troveblas ĉe la [vikio de motionEye](https://
 
 # Instalado sur Raspbian
 
-## Instalu ffmpeg kaj aliajn movajn dependojn:
+## Instalu ffmpeg kaj aliajn dependojn:
 
-    sudo apt-get install ffmpeg libmariadb3 libpq5 libmicrohttpd12
+    sudo apt install ffmpeg libmariadb3 libpq5 libmicrohttpd12 python-pip python-dev libssl-dev libcurl4-openssl-dev libjpeg-dev libz-dev
 
 ## Instalu motion:
 
@@ -19,10 +19,6 @@ Pli da informoj (sed en la angla) troveblas ĉe la [vikio de motionEye](https://
     sudo dpkg -i pi_buster_motion_4.2.2-1_armhf.deb
 
 noto: Raspbian Buster venas kun motion versio 4.1; estas tamen rekomendinde ke vi instalu version 4.2, kiel indikite supre
-
-## Instalu la dependojn de la deponejoj:
-
-    sudo apt-get install python-pip python-dev libssl-dev libcurl4-openssl-dev libjpeg-dev libz-dev
 
 ## Instalu motioneye
 
