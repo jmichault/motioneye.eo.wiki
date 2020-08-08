@@ -3,7 +3,7 @@ Bienvenue sur le wiki motioneye.eo!
 
 # Qu'est-ce que motionEye.eo?
 
-motionEye.eo est un fork de [motionEye](https://github.com/ccrisan/motioneye) partiellement traduit en espéranto et avec un support multilingue.
+motionEye.eo est un fork de [motionEye](https://github.com/ccrisan/motioneye) traduit en espéranto et avec un support multilingue.
 Les langues prises en charge sont le français et l'anglais.
 
 Plus d'informations (mais en anglais) peuvent être trouvées sur le [wiki motionEye](https://github.com/ccrisan/motioneye/wiki)
