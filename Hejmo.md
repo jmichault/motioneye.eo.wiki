@@ -2,7 +2,7 @@ Bonvenon al la vikio de motioneye.eo!
 
 # Kio estas motionEye.eo?
 
-motionEye.eo estas forko de [motionEye](https://github.com/ccrisan/motioneye) parte tradukita al esperanto kaj kun plurlingva subteno.  
+motionEye.eo estas forko de [motionEye](https://github.com/ccrisan/motioneye) tradukita al esperanto kaj kun plurlingva subteno.  
 La subtenataj lingvoj estas la franca kaj la angla.
 
 Pli da informoj (sed en la angla) troveblas ĉe la [vikio de motionEye](https://github.com/ccrisan/motioneye/wiki)
