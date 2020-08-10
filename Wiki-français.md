@@ -27,8 +27,6 @@ note: Raspbian Buster est livré avec la version 4.1 de motion ; il est toutefoi
     cd motioneye.eo
     sudo pip install .
 
-** note: ** Si pillow ne s'installe pas, vous pouvez essayer de l'installer à partir des réseaux officiels en utilisant `sudo apt-get install python-pillow`.
-
 ## Installez le service :
 
     sudo ./debian_install
