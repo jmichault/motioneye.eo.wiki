@@ -12,7 +12,7 @@ Plus d'informations (mais en anglais) peuvent être trouvées sur le [wiki motio
 
 ## Installez ffmpeg et d'autres dépendances :
 
-    sudo apt install ffmpeg libmariadb3 libpq5 libmicrohttpd12 python-pip python-dev libssl-dev libcurl4-openssl-dev libjpeg-dev libz-dev
+    sudo apt install ffmpeg libmariadb3 libpq5 libmicrohttpd12 python3-pip python3-dev libssl-dev libcurl4-openssl-dev libjpeg-dev libz-dev
 
 ## Installez motion:
 
