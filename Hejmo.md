@@ -11,7 +11,7 @@ Pli da informoj (sed en la angla) troveblas ĉe la [vikio de motionEye](https://
 
 ## Instalu ffmpeg kaj aliajn dependojn:
 
-    sudo apt install ffmpeg libmariadb3 libpq5 libmicrohttpd12 python-pip python-dev libssl-dev libcurl4-openssl-dev libjpeg-dev libz-dev
+    sudo apt install ffmpeg libmariadb3 libpq5 libmicrohttpd12 python3-pip python3-dev libssl-dev libcurl4-openssl-dev libjpeg-dev libz-dev
 
 ## Instalu motion:
 
@@ -50,9 +50,3 @@ Se vi volas, ke motioneye uzu lingvon krom la defaŭlta lingvo: modifu la dosier
     sudo pip install .
     sudo systemctl start motioneye
     
-
-
-
-
-
-
