@@ -9,25 +9,6 @@ Pli da informoj (sed en la angla) troveblas ĉe la [vikio de motionEye](https://
 
 # Instalado sur Raspbian
 
-## Instalu ffmpeg kaj aliajn dependojn:
-
-    sudo apt install ffmpeg libmariadb3 libpq5 libmicrohttpd12 python3-pip python3-dev libssl-dev libcurl4-openssl-dev libjpeg-dev libz-dev
-
-## Instalu motion:
-
-    wget https://github.com/Motion-Project/motion/releases/download/release-4.2.2/pi_buster_motion_4.2.2-1_armhf.deb  
-    sudo dpkg -i pi_buster_motion_4.2.2-1_armhf.deb
-
-noto: Raspbian Buster venas kun motion versio 4.1; estas tamen rekomendinde ke vi instalu version 4.2, kiel indikite supre
-
-## Instalu motioneye
-
-    git clone https://github.com/jmichault/motioneye.eo.git  
-    cd motioneye.eo  
-    sudo pip install .
-
-## Instalu la servon
-
     sudo ./debian_install
 
 Motioneye nun estas atingebla sur la haveno 8765: http://localhost:8765/ (aŭ http://IP_aŭ_nomo:8765/ de alia stacio en la loka reto). La uzanto defaŭlta estas "admin", sen pasvorto.
@@ -45,6 +26,6 @@ Se vi volas, ke motioneye uzu lingvon krom la defaŭlta lingvo: modifu la dosier
     cd motioneye.eo
     git pull
     sudo systemctl stop motioneye
-    sudo pip install .
+    sudo pip3 install .
     sudo systemctl start motioneye
     
